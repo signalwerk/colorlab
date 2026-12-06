@@ -31,8 +31,8 @@
     "prop-types": "^15.5.10",
     "rc-input-number": "^3.6.0",
     "rc-slider": "^7.0.8",
-    "react": "^15.4.1",
-    "react-dom": "^15.4.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-github-corner": "^0.3.0"
   },
   "devDependencies": {
