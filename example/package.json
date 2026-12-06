@@ -56,7 +56,7 @@
     "eslint-plugin-react": "^6.8.0",
     "react-transform-hmr": "^1.0.4",
     "style-loader": "^0.17.0",
-    "webpack": "^1.14.0",
+    "webpack": "^5.113.0",
     "webpack-dev-server": "^6.1.0"
   }
 }
