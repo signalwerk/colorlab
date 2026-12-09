@@ -56,8 +56,8 @@
     "mocha": "10.8.2",
     "sinon": "1.17.5",
     "sinon-chai": "2.8.0",
-    "webpack": "1.13.2",
-    "webpack-stream": "3.2.0"
+    "webpack": "5.113.0",
+    "webpack-stream": "7.0.0"
   },
   "babelBoilerplateOptions": {
     "entryFileName": "colorlab.js",
